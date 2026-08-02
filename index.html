@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Life of Heto</title>
+<meta name="description" content="Life of Heto — gamer, builder, and server-runner. Personal command center of Heto: the software I make and the worlds I play in." />
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html" aria-label="Life of Heto — home">
+      <span class="emblem" aria-hidden="true">
+        <svg viewBox="0 0 132 132"><defs><linearGradient id="em" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset=".5" stop-color="#9a5bff"/><stop offset="1" stop-color="#ff2a3a"/></linearGradient></defs><path d="M66 14 A52 52 0 1 1 29 29" fill="none" stroke="url(#em)" stroke-width="9" stroke-linecap="round"/><circle cx="66" cy="14" r="5" fill="#ff5b68"/><path d="M46 44 v44 M86 44 v44 M46 66 h40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span>
+        <span class="wordmark">HE<span>TO</span></span>
+        <span class="tag" style="display:block">Life of Heto</span>
+      </span>
+    </a>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html" class="active">Home</a>
+      <a href="builds.html">Builds</a>
+      <a href="play.html">Play</a>
+      <a href="shop.html">Shop</a>
+      <a href="#about">About</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home">
+  <div class="wrap hero">
+    <div>
+      <div class="hero-kick">Personal command center · <b>online</b></div>
+      <h1><span class="l1">LIFE OF</span><span class="l2">HETO</span></h1>
+      <p class="blurb">Gamer, builder, and server-runner. This is where the <b>software I make</b> and the <b>worlds I play in</b> live under one roof — same energy as the original, rebuilt for now.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="builds.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+          See what I build
+        </a>
+        <a class="btn ghost" href="play.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4l14 8-14 8z"/></svg>
+          Enter the arcade
+        </a>
+      </div>
+      <div class="stat-strip">
+        <div class="stat"><div class="k b">6+</div><div class="l">Projects</div></div>
+        <div class="stat"><div class="k g">SkyBlock</div><div class="l">Server DNA</div></div>
+        <div class="stat"><div class="k r">2008→</div><div class="l">On the web since</div></div>
+      </div>
+    </div>
+
+    <aside class="console runlight" style="--a:130deg">
+      <div class="scanhead"><span class="dot" style="color:var(--ok)"></span> live feed · heto's battlestation <span style="margin-left:auto">3:2 · online</span></div>
+      <div class="avatar-frame">
+        <img src="assets/heto-battlestation.jpg" alt="Cartoon of Heto at his battlestation in Megas XLR style — bearded, glasses, headset, gray polo, holding a Pepsi; surrounded by monitors showing code, a mecha game, and an Excel budget, a server rack and NAS, and anime posters (Yu Yu Hakusho, The Big O, InuYasha, Dragon Ball Z)" />
+      </div>
+      <div class="avatar-cap"><span>status: <b>online</b></span><span>gaming · coding · IT · anime</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ BUILDS teaser ============ -->
+<section id="builds">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">02 · The Work</div>
+      <h2 class="sec-title">Things I Build</h2>
+      <p class="sec-lede">The old site had a "Work" page — a video of what I did each week. These days the work is software: tools I actually run, built to be reliable enough to trust with long, unattended jobs.</p>
+    </div>
+
+    <div class="grid two">
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">💿</div>
+          <div><h3>AutoRipper</h3><div class="kind">Windows desktop · .NET / WinForms</div></div>
+          <span class="status pill on"><i></i>Released</span>
+        </div>
+        <p>Turns DVDs, Blu-rays, and 4K UHD discs into clean, correctly-named libraries for Plex and Jellyfin — concurrent rip + encode, LAN distributed encoding, live dashboard.</p>
+        <div class="links"><a class="clink" href="builds.html#autoripper">Read more →</a></div>
+      </article>
+
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">🛰️</div>
+          <div><h3>Home Command Center</h3><div class="kind">Cross-platform · .NET / Avalonia</div></div>
+          <span class="status pill dev"><i></i>In build</span>
+        </div>
+        <p>A themed control center for a whole household of machines — live health, one-click remote-in, and a built-in AI assistant. This whole site's look started here.</p>
+        <div class="links"><a class="clink" href="builds.html#command-center">Read more →</a></div>
+      </article>
+
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">🎮</div>
+          <div><h3>Game Mods &amp; Servers</h3><div class="kind">Modding · server ops</div></div>
+          <span class="status pill on"><i></i>Ongoing</span>
+        </div>
+        <p>Bending games a little — unlocking hidden content, tinkering with the tools, and setting up servers for friends. A straight line from the game-server days of the original site.</p>
+        <div class="links"><a class="clink" href="builds.html#mods">Read more →</a></div>
+      </article>
+
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">🌐</div>
+          <div><h3>This Website</h3><div class="kind">Static site · HTML / CSS</div></div>
+          <span class="status pill on"><i></i>Live</span>
+        </div>
+        <p>The one you're on — a ground-up rebuild of my old web-design-class final project. Same section map, brand-new command-center skin, hosts anywhere.</p>
+        <div class="links"><a class="clink" href="builds.html#website">Read more →</a></div>
+      </article>
+    </div>
+
+    <div class="sec-foot reveal">
+      <a class="viewall" href="builds.html">Explore all builds
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLAY teaser ============ -->
+<section id="play">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">03 · The Arcade</div>
+      <h2 class="sec-title">Play</h2>
+      <p class="sec-lede">The heart of the original Life of Heto: game servers and a place to hang out with friends from all over the world. Still the plan — modernized.</p>
+    </div>
+
+    <div class="grid two">
+      <article class="card reveal">
+        <div class="card-head">
+          <div class="card-ic">⛏️</div>
+          <div><h3>HetoCraft</h3><div class="kind">Minecraft · SkyBlock</div></div>
+          <span class="status pill dev"><i></i>Reviving</span>
+        </div>
+        <p>The signature server. Start on a floating island, build with friends, and grow a whole world over time — a revived take on the classic HetoCraft SkyBlock.</p>
+        <div class="links"><a class="clink" href="play.html#hetocraft">Read more →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-head">
+          <div class="card-ic">🔫</div>
+          <div><h3>Co-op Nights</h3><div class="kind">Killing Floor &amp; friends</div></div>
+          <span class="status pill off"><i></i>Scheduled</span>
+        </div>
+        <p>Wave-survival co-op with the crew — the spiritual heir of the old Killing Floor server. Pop in for a session when the lobby's up.</p>
+        <div class="links"><a class="clink" href="play.html#coop">Read more →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-head">
+          <div class="card-ic">🕹️</div>
+          <div><h3>The Backlog</h3><div class="kind">Whatever's in rotation</div></div>
+          <span class="status pill on"><i></i>Always</span>
+        </div>
+        <p>From flash-game afternoons to whatever's currently installed — the running list of what I'm actually playing. Drop in, say hi, join a match.</p>
+        <div class="links"><a class="clink" href="play.html#backlog">Read more →</a></div>
+      </article>
+    </div>
+
+    <div class="sec-foot reveal">
+      <a class="viewall" href="play.html">Enter the arcade
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOP teaser ============ -->
+<section id="shop">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">04 · The Shop</div>
+      <h2 class="sec-title">Heto Shop <span class="pill dev" style="vertical-align:middle;margin-left:8px"><i></i>Coming soon</span></h2>
+      <p class="sec-lede">Two aisles in the works: <b>merch</b> with the Heto brand, and <b>digital goods</b> — starting with the Home Command Center, with more to follow.</p>
+    </div>
+
+    <div class="grid two">
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">👕</div>
+          <div><h3>Merch</h3><div class="kind">Apparel · drinkware · stickers</div></div>
+          <span class="status pill dev"><i></i>Planned</span>
+        </div>
+        <p>Blue-and-red BLACKHETO gear — tees, hoodies, mugs, and sticker packs. Designs in progress; checkout goes live once the store is set up.</p>
+        <div class="links"><a class="clink" href="shop.html#merch">Preview →</a></div>
+      </article>
+
+      <article class="card notch reveal">
+        <div class="card-head">
+          <div class="card-ic">💾</div>
+          <div><h3>Digital</h3><div class="kind">Software · tools · extras</div></div>
+          <span class="status pill dev"><i></i>Planned</span>
+        </div>
+        <p>The Home Command Center and future digital releases. Downloads and licenses will be delivered through a secure checkout provider.</p>
+        <div class="links"><a class="clink" href="shop.html#digital">Preview →</a></div>
+      </article>
+    </div>
+
+    <div class="sec-foot reveal">
+      <a class="viewall" href="shop.html">Visit the shop
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">05 · Operator File</div>
+      <h2 class="sec-title">About Heto</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-body reveal">
+        <p class="lead">Life of Heto started as a scrappy personal site built for a web-design class — a place to play flash games, run game servers, and hang out with friends from all over the world.</p>
+        <p>That community streak never left. <b>These days I build software</b> — reliable Windows and cross-platform tools that do real, unglamorous work: ripping and encoding media libraries, keeping a house full of machines healthy, setting up servers, and modding the games I love.</p>
+        <p>The through-line is the same as it ever was: <b>make useful things, make them well, and share them.</b> This site is the hub where all of it — the builds and the play — lives together.</p>
+      </div>
+      <div class="facts reveal">
+        <div class="fact"><span class="fl">Handle</span><span class="fv"><b>Heto</b> · BLACKHETO</span></div>
+        <div class="fact"><span class="fl">Class</span><span class="fv">Builder / Gamer</span></div>
+        <div class="fact"><span class="fl">Stack</span><span class="fv">.NET · C# · Win32 · Avalonia</span></div>
+        <div class="fact"><span class="fl">Plays</span><span class="fv">Sandbox · Co-op · Survival</span></div>
+        <div class="fact"><span class="fl">Watches</span><span class="fv">Anime — mecha &amp; isekai</span></div>
+        <div class="fact"><span class="fl">Since</span><span class="fv"><b>2008</b> on the web</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONNECT ============ -->
+<section id="connect">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">06 · Uplink</div>
+      <h2 class="sec-title">Connect</h2>
+      <p class="sec-lede">Want to play, collaborate, or ask about a project? The channels are open.</p>
+    </div>
+    <div class="connect-grid">
+      <div class="connect-cta reveal">
+        <h3>Get in touch</h3>
+        <p>Best for project questions, collabs, or just saying hey. Goes straight to my inbox.</p>
+        <a class="btn primary" href="mailto:heto.black@gmail.com?subject=Hey%20Heto%20%E2%80%94%20from%20lifeofheto.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          Email Heto
+        </a>
+      </div>
+      <div class="link-list reveal">
+        <a class="social" href="https://github.com/jimmy952091" target="_blank" rel="noopener">
+          <span class="si"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17 4.7 18 5 18 5c.7 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></span>
+          <span class="txt"><span class="st">GitHub</span><span class="sh">the code I ship</span></span>
+          <span class="go">→</span>
+        </a>
+        <a class="social" href="https://steamcommunity.com/id/Heto/" target="_blank" rel="noopener">
+          <span class="si"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-9.9 8.9l5.4 2.2a2.8 2.8 0 0 1 1.6-.5l2.4-3.5v-.05a3.75 3.75 0 1 1 3.75 3.75h-.08l-3.45 2.46a2.82 2.82 0 0 1-5.6.4l-3.86-1.6A10 10 0 1 0 12 2zm-3.1 15.2l-1.24-.51a2.12 2.12 0 0 0 3.9-.2 2.12 2.12 0 0 0-2-2.94l1.28.53a1.56 1.56 0 1 1-1.94 2.12zm7.85-6.45a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>
+          <span class="txt"><span class="st">Steam</span><span class="sh">what I'm playing</span></span>
+          <span class="go">→</span>
+        </a>
+        <a class="social" href="https://www.youtube.com/@jimmy952091" target="_blank" rel="noopener">
+          <span class="si"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.4-.4-5a2.7 2.7 0 0 0-1.9-1.9C18.9 4.6 12 4.6 12 4.6s-6.9 0-8.7.5A2.7 2.7 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a2.7 2.7 0 0 0 1.9 1.9c1.8.5 8.7.5 8.7.5s6.9 0 8.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.6.4-5 .4-5zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
+          <span class="txt"><span class="st">YouTube</span><span class="sh">streams &amp; clips</span></span>
+          <span class="go">→</span>
+        </a>
+        <a class="social" href="https://discord.gg/q5tqV3qKKk" target="_blank" rel="noopener">
+          <span class="si"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4.5A18 18 0 0 0 15.6 3l-.2.4a13 13 0 0 1 3.9 2 12.5 12.5 0 0 0-10.6 0 13 13 0 0 1 3.9-2L12.4 3A18 18 0 0 0 8 4.5C4.9 9 4 13.4 4.4 17.7A18 18 0 0 0 9.9 20l.7-1.1a11 11 0 0 1-1.9-.9l.5-.4a12.9 12.9 0 0 0 11 0l.5.4c-.6.4-1.2.7-1.9.9l.7 1.1a18 18 0 0 0 5.5-2.3c.5-5-1-9.4-4.2-13.2zM9.7 15.1c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm4.6 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></svg></span>
+          <span class="txt"><span class="st">Discord</span><span class="sh">the hangout</span></span>
+          <span class="go">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap foot-inner">
+    <div>
+      <a class="brand" href="index.html" style="text-decoration:none">
+        <span class="emblem" style="width:30px;height:30px" aria-hidden="true">
+          <svg viewBox="0 0 132 132"><path d="M66 14 A52 52 0 1 1 29 29" fill="none" stroke="url(#em)" stroke-width="9" stroke-linecap="round"/><circle cx="66" cy="14" r="5" fill="#ff5b68"/><path d="M46 44 v44 M86 44 v44 M46 66 h40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="wordmark" style="font-size:16px">HE<span>TO</span></span>
+      </a>
+      <div class="foot-copy" style="margin-top:12px">&copy; <span id="yr">2026</span> Heto · Life of Heto<br><b>Rebuilt 2026</b> — successor to the 2013 original.</div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="builds.html">Builds</a>
+      <a href="play.html">Play</a>
+      <a href="shop.html">Shop</a>
+      <a href="#about">About</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var toggle = document.getElementById('navtoggle'), menu = document.getElementById('mainnav');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){ if(e.target.tagName==='A'){ menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); } });
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+</script>
+
+</body>
+</html>

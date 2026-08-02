@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Builds · Life of Heto</title>
+<meta name="description" content="The software Heto builds — AutoRipper, the Home Command Center, game mods and servers, and this website." />
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html" aria-label="Life of Heto — home">
+      <span class="emblem" aria-hidden="true">
+        <svg viewBox="0 0 132 132"><defs><linearGradient id="em" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset=".5" stop-color="#9a5bff"/><stop offset="1" stop-color="#ff2a3a"/></linearGradient></defs><path d="M66 14 A52 52 0 1 1 29 29" fill="none" stroke="url(#em)" stroke-width="9" stroke-linecap="round"/><circle cx="66" cy="14" r="5" fill="#ff5b68"/><path d="M46 44 v44 M86 44 v44 M46 66 h40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span><span class="wordmark">HE<span>TO</span></span><span class="tag" style="display:block">Life of Heto</span></span>
+    </a>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">Home</a>
+      <a href="builds.html" class="active">Builds</a>
+      <a href="play.html">Play</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#connect">Connect</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Home</a> / Builds</div>
+    <h1>Things I <span>Build</span></h1>
+    <p class="page-lede">The old site's "Work" page was a weekly video. Now the work is <b>software</b> — reliable Windows and cross-platform tools that do real, unglamorous jobs and are built to be trusted with long, unattended runs.</p>
+  </div>
+
+  <div class="page-body">
+    <div class="grid one">
+
+      <!-- AutoRipper -->
+      <article class="detail runlight" id="autoripper" style="--a:120deg; border-radius:var(--r); scroll-margin-top:80px">
+        <div class="detail-head">
+          <div class="card-ic">💿</div>
+          <div><h3>AutoRipper</h3><div class="kind">Windows desktop · .NET Framework / WinForms</div></div>
+          <span class="status pill on"><i></i>Released</span>
+        </div>
+        <p>A disc ripper and encoder that turns physical media — DVD, Blu-ray, and 4K UHD — into clean, correctly-named libraries for <b>Plex and Jellyfin</b>. It's built around real long jobs: a rip or encode can run 30+ minutes, so nothing fails silently and no bad file quietly lands in your permanent library.</p>
+        <ul class="feature-list">
+          <li>Concurrent pipeline — rips and encodes run in parallel, not one after the other</li>
+          <li>Metadata lookup and per-episode confirmation before anything is written</li>
+          <li>LAN distributed encoding — offload encodes to another machine</li>
+          <li>Live web dashboard to watch queues from anywhere on the network</li>
+          <li>Standalone music-ripping mode for audio CDs</li>
+          <li>Open source under the GNU AGPL v3</li>
+        </ul>
+        <div class="tags"><span class="badge">Plex / Jellyfin</span><span class="badge r">4K UHD</span><span class="badge">MakeMKV + HandBrake</span><span class="badge">Open source</span></div>
+        <div class="links">
+          <a class="clink" href="https://github.com/jimmy952091/AutoRipper" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2 0-.3-.5-1.5.2-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17 4.7 18 5 18 5c.7 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>View repo</a>
+          <a class="clink" href="https://github.com/jimmy952091/AutoRipper/releases" target="_blank" rel="noopener">Releases →</a>
+        </div>
+      </article>
+
+      <!-- Home Command Center -->
+      <article class="detail notch" id="command-center" style="scroll-margin-top:80px">
+        <div class="detail-head">
+          <div class="card-ic">🛰️</div>
+          <div><h3>Home Command Center</h3><div class="kind">Cross-platform · .NET / Avalonia</div></div>
+          <span class="status pill dev"><i></i>In build</span>
+        </div>
+        <p>A themed control center for a whole household of machines: see the live health of every PC, remote into any of them in one click, and ask a built-in AI assistant what's going on. <b>The dark blue-and-red look of this entire website started as this project's theme.</b></p>
+        <ul class="feature-list">
+          <li>Live fleet health — CPU, memory, disk, and status for every machine</li>
+          <li>One-click remote-in using each system's native RDP</li>
+          <li>Built-in AI assistant for questions and quick actions</li>
+          <li>Runs standalone (one PC) or fleet (hub + agents) from one codebase</li>
+          <li>Windows, Linux, and Android clients — one shared core</li>
+        </ul>
+        <div class="tags"><span class="badge">Fleet health</span><span class="badge">Native RDP</span><span class="badge r">Local AI</span><span class="badge">Avalonia</span></div>
+        <div class="links"><a class="clink muted">Details &amp; store listing coming soon</a></div>
+      </article>
+
+      <!-- Game Mods & Servers -->
+      <article class="detail notch" id="mods" style="scroll-margin-top:80px">
+        <div class="detail-head">
+          <div class="card-ic">🎮</div>
+          <div><h3>Game Mods &amp; Servers</h3><div class="kind">Modding · server operations</div></div>
+          <span class="status pill on"><i></i>Ongoing</span>
+        </div>
+        <p>Getting into games and bending them a little — unlocking hidden content, tinkering with the tools, and <b>setting up servers for friends</b>. A straight line from the game-server days of the original Life of Heto.</p>
+        <ul class="feature-list">
+          <li>Unlocking and exploring hidden/unused game content</li>
+          <li>Modding with community tooling (Unreal Engine projects and more)</li>
+          <li>Setting up and running dedicated servers for the crew</li>
+          <li>Eventual mod packs and helper tools to share</li>
+        </ul>
+        <div class="tags"><span class="badge">Unreal Engine</span><span class="badge">Server ops</span><span class="badge r">Community</span></div>
+        <div class="links"><a class="clink" href="play.html">See the servers in Play →</a></div>
+      </article>
+
+      <!-- This Website -->
+      <article class="detail notch" id="website" style="scroll-margin-top:80px">
+        <div class="detail-head">
+          <div class="card-ic">🌐</div>
+          <div><h3>This Website</h3><div class="kind">Static site · HTML / CSS</div></div>
+          <span class="status pill on"><i></i>Live</span>
+        </div>
+        <p>The site you're reading — a ground-up rebuild of my old web-design-class final project from 2013. Same six-section map as the original, wrapped in the command-center look, and built to <b>host anywhere</b> with no server needed.</p>
+        <ul class="feature-list">
+          <li>Hand-built, fully responsive — phone to widescreen</li>
+          <li>Command-center theme carried across every page</li>
+          <li>Static files — drop them on any host</li>
+          <li>Accessible: keyboard focus, reduced-motion support, alt text</li>
+        </ul>
+        <div class="tags"><span class="badge">Rebuilt 2026</span><span class="badge">Responsive</span><span class="badge r">Self-hosted</span></div>
+        <div class="links"><a class="clink" href="index.html">Back to the hub →</a></div>
+      </article>
+
+    </div>
+
+    <div class="sec-foot" style="margin-top:34px">
+      <a class="viewall" href="index.html#connect">Got a project in mind? Get in touch
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-inner">
+    <div>
+      <a class="brand" href="index.html" style="text-decoration:none">
+        <span class="emblem" style="width:30px;height:30px" aria-hidden="true">
+          <svg viewBox="0 0 132 132"><path d="M66 14 A52 52 0 1 1 29 29" fill="none" stroke="url(#em)" stroke-width="9" stroke-linecap="round"/><circle cx="66" cy="14" r="5" fill="#ff5b68"/><path d="M46 44 v44 M86 44 v44 M46 66 h40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="wordmark" style="font-size:16px">HE<span>TO</span></span>
+      </a>
+      <div class="foot-copy" style="margin-top:12px">&copy; <span id="yr">2026</span> Heto · Life of Heto<br><b>Rebuilt 2026</b> — successor to the 2013 original.</div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="builds.html">Builds</a>
+      <a href="play.html">Play</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#connect">Connect</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var toggle = document.getElementById('navtoggle'), menu = document.getElementById('mainnav');
+  toggle.addEventListener('click', function(){ var open = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', open?'true':'false'); });
+  menu.addEventListener('click', function(e){ if(e.target.tagName==='A'){ menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); } });
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+</script>
+
+</body>
+</html>
