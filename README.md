@@ -1,4 +1,4 @@
-# Life of Heto
+# World of Heto
 
 Personal-brand website for **Heto** — a modern rebuild of the original 2013
 "Life of Heto" site, in a dark blue/red "command center" style.
