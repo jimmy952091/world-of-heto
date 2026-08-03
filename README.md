@@ -12,7 +12,7 @@ Static site — plain HTML + CSS, no build step. Hosted on GitHub Pages.
 - `shop.html` — Heto Shop (placeholder; checkout not yet wired)
 - `assets/site.css` — shared stylesheet (all pages)
 - `assets/heto-battlestation.jpg` — hero artwork
-- `assets/favicon.ico`
+- `assets/favicon.svg` + `assets/favicon.png` (the H-in-circle logo)
 
 ## Local preview
 Open `index.html` in a browser, or from this folder run:
