@@ -289,6 +289,19 @@ a.pbtn.live{color:#fff; border-color:var(--blue); background:linear-gradient(180
   cursor:pointer; text-decoration:none; transition:.16s;}
 a.pbtn.live:hover{border-color:var(--red); box-shadow:0 0 14px rgba(255,42,58,.3);}
 
+/* ---------- video (stream) thumbnail cards ---------- */
+.vidthumb{display:block; position:relative; aspect-ratio:16/9; border-radius:10px; overflow:hidden;
+  border:1px solid var(--line2); margin-bottom:15px; background:#0c1017;}
+.vidthumb img{width:100%; height:100%; object-fit:cover; transition:transform .3s ease;}
+.vidthumb:hover img{transform:scale(1.05);}
+.vidthumb::after{content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg, transparent 45%, rgba(8,11,18,.55));}
+.vidthumb .play{position:absolute; inset:0; display:grid; place-items:center; z-index:1;}
+.vidthumb .play span{width:52px; height:52px; border-radius:50%; display:grid; place-items:center;
+  background:rgba(255,42,58,.92); box-shadow:0 0 22px rgba(255,42,58,.5); transition:transform .2s;}
+.vidthumb:hover .play span{transform:scale(1.1);}
+.vidthumb .play svg{width:20px; height:20px; fill:#fff; margin-left:3px;}
+
 /* ---------- footer ---------- */
 footer.site{border-top:1px solid var(--line); padding:36px 0 44px; margin-top:20px;
   background:linear-gradient(180deg,transparent,rgba(8,11,18,.7));}
