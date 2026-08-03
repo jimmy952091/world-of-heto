@@ -302,6 +302,26 @@ a.pbtn.live:hover{border-color:var(--red); box-shadow:0 0 14px rgba(255,42,58,.3
 .vidthumb:hover .play span{transform:scale(1.1);}
 .vidthumb .play svg{width:20px; height:20px; fill:#fff; margin-left:3px;}
 
+/* ---------- expandable parts list (PC builds) ---------- */
+.parts{margin-top:14px; border-top:1px solid var(--line); padding-top:12px;}
+.parts summary{cursor:pointer; font-family:var(--sans); font-weight:800; font-size:12px;
+  letter-spacing:.08em; text-transform:uppercase; color:var(--blue-soft);
+  list-style:none; display:flex; align-items:center; gap:8px;}
+.parts summary::-webkit-details-marker{display:none}
+.parts summary::before{content:"\25B8"; color:var(--ink-dim); transition:transform .2s;}
+.parts[open] summary::before{transform:rotate(90deg);}
+.parts summary:hover{color:#fff}
+.parts-list{list-style:none; margin:13px 0 0; padding:0; display:grid; gap:8px;}
+.parts-list li{font-size:13px; color:var(--ink); display:grid; grid-template-columns:104px 1fr;
+  gap:10px; align-items:baseline;}
+.parts-list .pt{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--ink-faint);}
+.parts-list li.added .pt{color:var(--red-soft);}
+.parts-list a{color:var(--blue-soft); text-decoration:none;}
+.parts-list a:hover{color:#fff; text-decoration:underline;}
+.parts-note{margin:13px 0 0; font-size:12px; color:var(--ink-dim); font-style:italic; line-height:1.5;}
+@media(max-width:420px){ .parts-list li{grid-template-columns:1fr; gap:2px;} }
+
 /* ---------- footer ---------- */
 footer.site{border-top:1px solid var(--line); padding:36px 0 44px; margin-top:20px;
   background:linear-gradient(180deg,transparent,rgba(8,11,18,.7));}
